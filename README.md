@@ -1,163 +1,145 @@
-# 📦 Supply Chain Analysis Dashboard
-![Dashboard](Supplychaindashboard.png)
 
-## 📑 Table of Contents
-- [Project Overview](#project-overview)  
-- [Data Sources](#data-sources)  
-- [Skills and Tools Used](#skills-and-tools-used)  
-- [Project Scope](#project-scope)  
-- [Results / Findings](#results--findings)
+# 📦 Supply Chain Analytics & Business Intelligence Dashboard
 
----
+![Supply Chain Dashboard](Supplychaindashboard.png)
 
-## 🧩 Project Overview
+## 📌 About the Project
 
-This Power BI dashboard provides an in-depth analysis of a supply chain dataset covering product performance, production, shipping, and supplier efficiency.  
-The goal was to uncover bottlenecks and cost optimization opportunities across the supply chain process using interactive visual analytics.
+This project focuses on exploring and analyzing supply chain operations through an interactive dashboard built using Microsoft Power BI.
+
+It provides a consolidated view of business performance by examining product categories, manufacturing expenses, logistics, delivery timelines, and supplier activities. The dashboard helps transform raw operational data into useful information for identifying inefficiencies and supporting data-driven decisions.
 
 ---
 
-## 🗂 Data Sources
+## 📂 Dataset Information
 
-- **Dataset Name**: `supply_chain_data.csv`  
-- **Records**: 1000+ rows  
-- **Columns Included**:
-  - Product information (type, price, defect rates)
-  - Cost data (manufacturing, shipping, total costs)
-  - Operational metrics (lead time, shipping time, production volumes)
-  - Supplier, customer segment, and transportation mode
+**Dataset:** `supply_chain_data.csv`
 
----
+**Dataset Size:** 1,000+ records
 
-## 🛠 Skills and Tools Used
+The dataset contains the following information:
 
-| Category        | Tools / Skills                          |
-|-----------------|------------------------------------------|
-| BI Tool         | Power BI Desktop                         |
-| Data Wrangling  | Power Query                              |
-| Data Modeling   | DAX Measures                             |
-| Visualization   | Bar chart, column chart, donut chart, KPI cards, slicers |
-| Analysis        | Profitability, supplier performance, shipping analysis |
+- Product categories, product prices, and quality metrics
+- Manufacturing expenses and shipping charges
+- Production quantities and delivery durations
+- Supplier details and customer demographics
+- Transportation methods and product defect percentages
 
 ---
 
-## 🎯 Project Scope
+## ⚙️ Tools & Technical Skills
 
-- Import and clean the dataset using Power Query  
-- Create DAX measures for KPIs:
-  - Total Revenue
-  - Total Cost
-  - Total Profit
-  - Average Lead Time
-  - Average Shipping Time
-  - Defect Rate
-- Design visualizations to represent key metrics
-- Add slicers for Product Type, Supplier Name, and Transportation Mode
-- Provide a user-friendly, interactive dashboard
+| Technology | Purpose |
+|---|---|
+| Power BI Desktop | Dashboard creation and reporting |
+| Power Query | Data cleaning and transformation |
+| DAX | KPI calculations and analytical measures |
+| Data Visualization | Charts, graphs, KPI cards, and slicers |
+| Business Intelligence | Performance monitoring and data interpretation |
 
 ---
 
-## 📊 Results / Findings
+## 🚀 Project Development
 
-| 📌 Focus Area         | 🔎 Key Insight                                       | ✅ Recommendation                                      |
-|----------------------|------------------------------------------------------|--------------------------------------------------------|
-| **Product Revenue**   | Few product types (e.g., skincare) dominate revenue | Focus inventory and promotions on top performers       |
-| **Shipping Costs**    | One transport mode (e.g., road) dominates cost      | Reevaluate carrier selection and logistics strategy     |
-| **Supplier Load**     | Majority production from few suppliers              | Diversify supplier base to reduce supply chain risk     |
-| **Shipping Time**     | Some products have longer delivery time             | Optimize logistics for high-delay SKUs                 |
-| **Defect Rate**       | Certain products exceed 2–3% defect rates           | Investigate supplier quality and improve inspections   |
+The dashboard was developed through the following stages:
 
----
+**1. Data Import and Preparation**
+- Loaded the CSV dataset into Power BI.
+- Checked data types, missing values, and inconsistencies.
+- Applied necessary transformations using Power Query.
 
-## 📎 Project Files
-- `Supply_Chain_Analysis_.pbix` – Power BI Dashboard
-- `supply_chain_data.csv` – Raw dataset
+**2. Data Analysis and Calculations**
+- Created DAX measures to calculate important business metrics.
+- Evaluated revenue, expenses, profitability, and operational efficiency.
 
----
+**3. Dashboard Development**
+- Created visual reports using different chart types.
+- Used KPI cards to highlight important performance indicators.
+- Added interactive slicers for product categories, suppliers, and transportation methods.
 
-## 📌 Conclusion
-
-This Power BI project offered actionable insights into the supply chain’s operational health by analyzing key metrics like revenue, profit, shipping performance, and defect rates. It helps to focus on top-performing products, reduce cost leakages, and improve supplier reliability.
-
----# 📦 Supply Chain Analysis Dashboard
-![Dashboard](Supplychaindashboard.png)
-
-## 📑 Table of Contents
-- [Project Overview](#project-overview)  
-- [Data Sources](#data-sources)  
-- [Skills and Tools Used](#skills-and-tools-used)  
-- [Project Scope](#project-scope)  
-- [Results / Findings](#results--findings)
+**4. Performance Evaluation**
+- Compared product category performance.
+- Examined supplier contributions.
+- Analyzed shipping expenses and delivery durations.
+- Reviewed product quality through defect metrics.
 
 ---
 
-## 🧩 Project Overview
+## 📈 Key Metrics Tracked
 
-This Power BI dashboard provides an in-depth analysis of a supply chain dataset covering product performance, production, shipping, and supplier efficiency.  
-The goal was to uncover bottlenecks and cost optimization opportunities across the supply chain process using interactive visual analytics.
+The dashboard focuses on the following performance indicators:
 
----
-
-## 🗂 Data Sources
-
-- **Dataset Name**: `supply_chain_data.csv`  
-- **Records**: 1000+ rows  
-- **Columns Included**:
-  - Product information (type, price, defect rates)
-  - Cost data (manufacturing, shipping, total costs)
-  - Operational metrics (lead time, shipping time, production volumes)
-  - Supplier, customer segment, and transportation mode
+| KPI | Description |
+|---|---|
+| Total Revenue | Overall revenue generated |
+| Total Cost | Combined operational and shipping expenses |
+| Total Profit | Difference between revenue and cost |
+| Average Lead Time | Average time required for production |
+| Average Shipping Time | Average product delivery duration |
+| Defect Rate | Percentage of defective products |
 
 ---
 
-## 🛠 Skills and Tools Used
+## 🔍 Analytical Observations
 
-| Category        | Tools / Skills                          |
-|-----------------|------------------------------------------|
-| BI Tool         | Power BI Desktop                         |
-| Data Wrangling  | Power Query                              |
-| Data Modeling   | DAX Measures                             |
-| Visualization   | Bar chart, column chart, donut chart, KPI cards, slicers |
-| Analysis        | Profitability, supplier performance, shipping analysis |
+The analysis is designed to explore five major business areas:
 
----
+**Product Category Analysis**
+- Compare revenue generated by different product categories.
+- Identify products contributing significantly to overall sales.
 
-## 🎯 Project Scope
+**Logistics Cost Analysis**
+- Examine shipping expenses across transportation methods.
+- Identify opportunities to improve transportation cost efficiency.
 
-- Import and clean the dataset using Power Query  
-- Create DAX measures for KPIs:
-  - Total Revenue
-  - Total Cost
-  - Total Profit
-  - Average Lead Time
-  - Average Shipping Time
-  - Defect Rate
-- Design visualizations to represent key metrics
-- Add slicers for Product Type, Supplier Name, and Transportation Mode
-- Provide a user-friendly, interactive dashboard
+**Supplier Analysis**
+- Evaluate production distribution among suppliers.
+- Understand supplier contribution and dependency.
+
+**Delivery Performance**
+- Compare lead times and shipping durations.
+- Identify products and processes associated with longer delivery times.
+
+**Quality Analysis**
+- Monitor defect percentages across product categories.
+- Identify areas that may require better quality control.
 
 ---
 
-## 📊 Results / Findings
+## 💡 Business Value
 
-| 📌 Focus Area         | 🔎 Key Insight                                       | ✅ Recommendation                                      |
-|----------------------|------------------------------------------------------|--------------------------------------------------------|
-| **Product Revenue**   | Few product types (e.g., skincare) dominate revenue | Focus inventory and promotions on top performers       |
-| **Shipping Costs**    | One transport mode (e.g., road) dominates cost      | Reevaluate carrier selection and logistics strategy     |
-| **Supplier Load**     | Majority production from few suppliers              | Diversify supplier base to reduce supply chain risk     |
-| **Shipping Time**     | Some products have longer delivery time             | Optimize logistics for high-delay SKUs                 |
-| **Defect Rate**       | Certain products exceed 2–3% defect rates           | Investigate supplier quality and improve inspections   |
+The dashboard can support business teams in:
 
----
-
-## 📎 Project Files
-- `Supply_Chain_Analysis_.pbix` – Power BI Dashboard
-- `supply_chain_data.csv` – Raw dataset
+- Improving inventory and product planning.
+- Monitoring manufacturing and transportation costs.
+- Evaluating supplier performance.
+- Identifying delivery delays.
+- Strengthening product quality monitoring.
+- Making informed operational decisions.
 
 ---
 
-## 📌 Conclusion
+## 📁 Repository Structure
 
-This Power BI project offered actionable insights into the supply chain’s operational health by analyzing key metrics like revenue, profit, shipping performance, and defect rates. It helps to focus on top-performing products, reduce cost leakages, and improve supplier reliability.
+```text
+Supply-Chain-Analytics/
+│
+├── Supplychaindashboard.png
+├── supply_chain_data.csv
+├── Supply_Chain_Analysis_.pbix
+└── README.md
+```
 
 ---
+
+## 🏁 Final Overview
+
+Through this project, I explored how business intelligence tools can simplify supply chain analysis and improve operational visibility.
+
+Working with Power BI, Power Query, and DAX provided practical experience in data preparation, KPI development, interactive reporting, and business performance analysis.
+
+This project demonstrates the application of data analytics techniques to real-world supply chain management challenges.
+
+---
+
+**Technologies:** Power BI | Power Query | DAX | Data Analytics | Business Intelligence
